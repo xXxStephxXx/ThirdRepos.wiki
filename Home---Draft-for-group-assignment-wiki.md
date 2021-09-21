@@ -17,7 +17,7 @@ MEMBERS - Member page: Members
 
 Collaborators        Jiawei Huang               Stephanie Lewis          Nicholas Turci
                          (Student 1)               (Student 2)              (Student 3)
------------------------------------
+
 Responsibilities     Develop feat_PersonalInfo | Develop Branch_appointments_5
 
 ---
